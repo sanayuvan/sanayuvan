@@ -39,7 +39,7 @@ A collection of C programs organised by topic, covering algorithms and data stru
 
 ## 🤝 Connect With Me
 
-- LinkedIn: [My LinkedIn Profile](https://linkedin.com/in/sana-yuvan-8318a4379)
+- LinkedIn: [Connect with me](https://www.linkedin.com/in/sana-yuvan-8318a4379/)
 - GitHub: [My GitHub Profile](https://github.com/sanayuvan)
 
 ---
