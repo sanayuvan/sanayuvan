@@ -1,16 +1,47 @@
-## Hi there 👋
 
-<!--
-**sanayuvan/sanayuvan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Sana Yuvan Sree! 👋
 
-Here are some ideas to get you started:
+🎓 Computer Science Engineering Student at Manipal Academy of Higher Education
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👩‍💻 About Me
+
+- 🌱 Currently learning programming and computer science fundamentals.
+- 💻 Practising C, C++, Java and Python.
+- 🧠 Exploring Data Structures and Algorithms.
+- 🔍 Interested in Artificial Intelligence, Data Analytics and Cybersecurity.
+- 🚀 Building practical projects to improve my technical skills.
+- 🎯 Aspiring to build a career in the technology industry.
+
+## 🛠️ Technical Skills
+
+**Programming Languages**
+- C
+- C++
+- Java
+- Python
+
+**Computer Science Fundamentals**
+- Data Structures and Algorithms
+- Problem Solving
+
+**Currently Exploring**
+- SQL and Database Management
+- Artificial Intelligence
+- Cybersecurity
+- Software Testing
+
+## 📂 My Projects
+
+### C Programming Practice
+A collection of C programs organised by topic, covering algorithms and data structures.
+
+[View Project](https://github.com/sanayuvan/c-programming-practice)
+
+## 🤝 Connect With Me
+
+- LinkedIn: [My LinkedIn Profile](https://linkedin.com/in/sana-yuvan-8318a4379)
+- GitHub: [My GitHub Profile](https://github.com/sanayuvan)
+
+---
+
+⭐ Always learning, building and exploring new technologies!
